@@ -4,7 +4,7 @@ import os
 import requests
 from bs4 import BeautifulSoup
 
-URL = "https://www.sauthermes.com/fr/billetterie/"
+URL = "https://billetterie2027.sauthermes.com/"
 STATE_FILE = "state.json"
 HEADERS = {
     "User-Agent": (
